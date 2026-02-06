@@ -1,0 +1,28 @@
+/* RESET unwanted CRA defaults */
+.App {
+  text-align: left;   /* was center - this affects layouts */
+}
+
+/* Remove unused CRA styles */
+.App-logo {
+  display: none;
+}
+
+.App-header {
+  background: none;
+  min-height: auto;
+  display: block;
+  color: inherit;
+}
+
+/* App-link reset */
+.App-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Remove CRA logo animation */
+@keyframes App-logo-spin {
+  from { transform: none; }
+  to { transform: none; }
+}
